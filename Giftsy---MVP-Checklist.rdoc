@@ -4,13 +4,18 @@
 == Hosting on Heroku
 
 == Shopping Cart
+* Logged in users can add items to their carts
+* User can remove items from their own carts
+* Carts are updated if someone else purchases the stuff
+* items in the cart persist through the multiple logins
+
 == Comments / Reviews
 == Search
 == Bonus: Categories
 == Bonus: Favorites
 === Product Listings
-* Adequate styling
-* Smooth, bug-free navigation
+* Only users registered as sellers can create listings
+* Listings have picture, quantity, price, Each listing belongs to a shop
 * Adequate and appropriate seeds to demonstrate the feature
 Feature 2
 Adequate styling
