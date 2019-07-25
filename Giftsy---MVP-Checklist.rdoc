@@ -8,10 +8,10 @@
 == Search
 == Bonus: Categories
 == Bonus: Favorites
-Product Listings
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+=== Product Listings
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 Feature 2
 Adequate styling
 Smooth, bug-free navigation
