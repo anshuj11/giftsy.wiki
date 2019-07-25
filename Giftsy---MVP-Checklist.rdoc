@@ -1,13 +1,13 @@
-= MVP Checklist Format 
-New account creation, login, and guest/demo login
-A production README (NB: check out the sample production README - Accessing this on GitHub? Use this link.)
-Hosting on Heroku
 
-Shopping Cart
-Comments / Reviews
-Search
-Bonus: Categories
-Bonus: Favorites
+== New account creation, login, and guest/demo login
+== A production README (NB: check out the sample production README - Accessing this on GitHub? Use this link.)
+== Hosting on Heroku
+
+== Shopping Cart
+== Comments / Reviews
+== Search
+== Bonus: Categories
+== Bonus: Favorites
 Product Listings
 Adequate styling
 Smooth, bug-free navigation
