@@ -15,3 +15,23 @@
 | created_at           | date               |                                 |
 | updated_at           | date               |                                 |
 | favorite_shops       | array of integers  |                                 |
+
+### Listings
+| column_name | type             | constraints                        |
+|-------------|------------------|------------------------------------|
+| listing_id  | integer          | null: false                        |
+| title       | string           | null: false, max 140 characters    |
+| category    | string           | choose from allowed categories     |
+| subcategory | string           | choose from allowed sub-categories |
+| img1        | image            | null: false                        |
+| img2        | image            |                                    |
+| img3        | image            |                                    |
+| img4        | image            |                                    |
+| img5        | image            |                                    |
+| description | text             | null: false                        |
+| tags        | array of strings |                                    |
+| color       | string           |                                    |
+| price       | float            | null: false, can't be 0            |
+| shipping    | float            | null: false                        |
+|             |                  |                                    |
+|             |                  |                                    |
