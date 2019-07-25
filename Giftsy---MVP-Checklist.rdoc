@@ -1,4 +1,4 @@
-<h1> MVP Checklist Format </h1>
+= MVP Checklist Format 
 New account creation, login, and guest/demo login
 A production README (NB: check out the sample production README - Accessing this on GitHub? Use this link.)
 Hosting on Heroku
