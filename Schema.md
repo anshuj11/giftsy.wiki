@@ -1,4 +1,4 @@
-Users                           
+|Users                 |                    |                                 |                      
 |----------------------|--------------------|---------------------------------|
 | id                   | integer            | not null, unique, primary key   |
 | Username             | string             | not null, unique                |
