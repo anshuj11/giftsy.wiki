@@ -48,3 +48,11 @@
 
 
 ### Tags and Listing Join Table
+
+
+| column_name | type    | constraints |
+|-------------|---------|-------------|
+| Listing_id  | integer | null: false |
+| Tag_id      | integer | null: false |
+
+
