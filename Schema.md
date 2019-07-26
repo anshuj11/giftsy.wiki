@@ -78,3 +78,13 @@
 | shop_id     | integer | null: false |
 
 ### Reviews
+
+| column_name             | data_type | constraints                  |
+|-------------------------|-----------|------------------------------|
+| Review_id               | integer   | null: false                  |
+| Body                    | text      | null: false, minimum 5 words |
+| Reviewer_id(user_id)    | integer   | null: false, foreign_key     |
+| created_at              | date      | null: false                  |
+| Reviewer_name(username) | string    | null: false                  |
+| stars                   | integer   | null: false 1-5              |
+
