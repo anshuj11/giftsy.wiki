@@ -1,7 +1,7 @@
 |Users                 |                    |                                 |                      
 |----------------------|--------------------|---------------------------------|
 | id                   | integer            | not null, unique, primary key   |
-| Username             | string             | not null, unique                |
+| Username             | string             | not null, unique                | 
 | Email                | string             | formatted in the form of string |
 | password_digest      | string             | not null, unique                |
 | session_token        | string             | not null, unique                |
@@ -37,9 +37,13 @@
 |             |                  |                                    |
 
 ###Listing Tags
+
+
 | column_name | type    | constraints                     |
 |-------------|---------|---------------------------------|
 | tag_id      | integer | null: false                     |
 | tag_title   | string  | null: false, max 140 characters |
+
+
 
 ###Tags and Listing Join Table
