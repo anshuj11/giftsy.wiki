@@ -88,3 +88,11 @@
 | Reviewer_name(username) | string    | null: false                  |
 | stars                   | integer   | null: false 1-5              |
 
+### Reviews Shop Join
+
+| Column_name | data_type | constraints |
+|-------------|-----------|-------------|
+| id          | integer   | null: false |
+| review_id   | integer   | null: false |
+| shop_id     | integer   | null: false |
+
