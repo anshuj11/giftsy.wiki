@@ -35,3 +35,11 @@
 | shipping    | float            | null: false                        |
 |             |                  |                                    |
 |             |                  |                                    |
+
+###Listing Tags
+| column_name | type    | constraints                     |
+|-------------|---------|---------------------------------|
+| tag_id      | integer | null: false                     |
+| tag_title   | string  | null: false, max 140 characters |
+
+###Tags and Listing Join Table
