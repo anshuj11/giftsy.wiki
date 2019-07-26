@@ -36,7 +36,8 @@
 |             |                  |                                    |
 |             |                  |                                    |
 
-###Listing Tags
+
+### Listing Tags
 
 
 | column_name | type    | constraints                     |
@@ -46,4 +47,4 @@
 
 
 
-###Tags and Listing Join Table
+### Tags and Listing Join Table
