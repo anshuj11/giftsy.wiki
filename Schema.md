@@ -69,4 +69,12 @@
 | sales            | integer | null false(auto populated) |
 | seller(username) | string  | null false, unique         |
 
+### Shop and Listings Join Table
+
+| Column_name | Type    | Constraints |
+|-------------|---------|-------------|
+| Id          | integer | null: false |
+| listing_id  | integer | null: false |
+| shop_id     | integer | null: false |
+
 ### Reviews
