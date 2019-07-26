@@ -56,3 +56,17 @@
 | Tag_id      | integer | null: false |
 
 
+### Shop
+
+| Column_name      | Type    | Constraints                |
+|------------------|---------|----------------------------|
+| Shop_id          | integer | null false, unique, index  |
+| shop_name        | string  | null false, unique         |
+| location         | string  |                            |
+| description      | string  | null false                 |
+| banner           | image   |                            |
+| vacation mode    | on/off  | off: By default            |
+| sales            | integer | null false(auto populated) |
+| seller(username) | string  | null false, unique         |
+
+### Reviews
