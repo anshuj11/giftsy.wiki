@@ -1,7 +1,7 @@
 Components:
 
 * Root
- ** App
+ * App
  * NavBar
  * Footer
 
