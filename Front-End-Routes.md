@@ -1,9 +1,9 @@
 Components:
 
 * Root
-* * App
-* * NavBar
-* * Footer
+ ** App
+ * NavBar
+ * Footer
 
 ### Routes defined under navbar
 * /users/:userId
