@@ -14,6 +14,12 @@ GET / StaticPagesController#root
 ### shops
 * GET /api/shops - all the shops
 * GET /api/shops/:id - details of one particular shop
+cart
+GET /api/user/:id/cart - all the items in cart
+GET /api/user/:id/cart/:id - info of a particular items
+DELETE /api/user/:id/cart/:id - delete an item from the cart
+
+
 
 
 
