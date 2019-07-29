@@ -6,8 +6,6 @@
 | password_digest      | string             | not null, unique                |
 | session_token        | string             | not null, unique                |
 | seller_id            | integer            |                                 |
-| shop_name            | string             |                                 |
-| likes                |  array of integers |                                 |
 | orders               | array of integers  |                                 |
 | cart                 | array of integers  |                                 |
 | address              | string             |                                 |
