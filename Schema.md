@@ -82,7 +82,6 @@
 | Body                    | text      | null: false, minimum 5 words |
 | Reviewer_id(user_id)    | integer   | null: false, foreign_key     |
 | created_at              | date      | null: false                  |
-| Reviewer_name(username) | string    | null: false                  |
 | stars                   | integer   | null: false 1-5              |
 
 ### Reviews Shop Join
@@ -119,3 +118,12 @@
 | cart_id     | integer   | not_null         |
 | listing_id  | integer   | not_null         |
 | created_at  | datetime  | not_null         |
+
+### Tags Listing Join Table
+
+| Column_name | data_type | constraints      |
+|-------------|-----------|------------------|
+| id          | integer   | not_null, unique |
+| tag         | string    | not_null         |
+| listing_id  | integer   | not_null         |
+
