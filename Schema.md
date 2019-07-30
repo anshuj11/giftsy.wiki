@@ -94,3 +94,10 @@
 | review_id   | integer   | null: false |
 | shop_id     | integer   | null: false |
 
+### Likes Listings Users Join
+
+| Column_name      | data_type | constraints |
+|------------------|-----------|-------------|
+| id               | integer   | not_null    |
+| listing_id       | integer   | not_null    |
+| liker_id(userid) | integer   | not_null    |
