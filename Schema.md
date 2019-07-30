@@ -6,8 +6,7 @@
 | password_digest      | string             | not null, unique                |
 | session_token        | string             | not null, unique                |
 | seller_id            | integer            |                                 |
-| orders               | array of integers  |                                 |
-| cart                 | array of integers  |                                 |
+| cart_id              | integer            |                                 |
 | address              | string             |                                 |
 | default payment info | encrypted          |                                 |
 | created_at           | date               |                                 |
@@ -101,3 +100,22 @@
 | id               | integer   | not_null    |
 | listing_id       | integer   | not_null    |
 | liker_id(userid) | integer   | not_null    |
+
+### Order Buyer Join Table
+
+| Column_name | data_type | constraints         |
+|-------------|-----------|---------------------|
+| id          | integer   | not_null, unique    |
+| order_id    | integer   | not_null            |
+| user_id     | integer   | not_null            |
+| order_date  | integer   | not_null            |
+
+
+### Cart Listing Join Table
+
+| Column_name | data_type | constraints      |
+|-------------|-----------|------------------|
+| id          | integer   | not_null, unique |
+| cart_id     | integer   | not_null         |
+| listing_id  | integer   | not_null         |
+| created_at  | datetime  | not_null         |
